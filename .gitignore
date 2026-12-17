@@ -1,0 +1,7 @@
+# Python 缓存
+__pycache__/
+
+# 本地产物
+.*
+*.mp4
+!.gitignore
